@@ -1,11 +1,11 @@
 package foundation.metaplex.rpc.serializers
 
 import com.funkatronics.kborsh.Borsh
-import com.solana.rpccore.Rpc20Response
+import com.trezoa.rpccore.Rpc20Response
 import foundation.metaplex.rpc.Account
 import foundation.metaplex.rpc.AccountInfoSerializer
 import foundation.metaplex.rpc.RpcGetAccountInfoConfiguration
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.builtins.ListSerializer
@@ -154,7 +154,7 @@ class SerializerTests {
             ignoreUnknownKeys = true
         }
         val serializer = Rpc20Response.serializer(
-            SolanaResponseSerializer(
+            TrezoaResponseSerializer(
                 ListSerializer(
                     Account.serializer(
                         BorshAsBase64JsonArraySerializer(Metadata.serializer())

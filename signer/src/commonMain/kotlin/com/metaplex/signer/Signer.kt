@@ -1,10 +1,10 @@
 package com.metaplex.signer
 
-import com.solana.publickey.PublicKey
+import com.trezoa.publickey.PublicKey
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName
 
-import com.solana.signer.Signer as CoreSigner
+import com.trezoa.signer.Signer as CoreSigner
 
 /**
  * The Signer interface represents an entity capable of signing messages using a public key.

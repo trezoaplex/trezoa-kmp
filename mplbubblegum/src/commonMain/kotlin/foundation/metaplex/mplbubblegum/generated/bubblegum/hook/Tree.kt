@@ -7,7 +7,7 @@ import com.ditchoom.buffer.allocate
 import com.funkatronics.kborsh.BorshDecoder
 import com.funkatronics.kborsh.BorshEncoder
 import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.UseSerializers

@@ -5,14 +5,14 @@ import foundation.metaplex.rpc.serializers.AnchorAccountSerializer
 import foundation.metaplex.rpc.serializers.BorshAsBase64JsonArraySerializer
 import foundation.metaplex.rpc.serializers.PublicKeyAsStringSerializer
 import foundation.metaplex.rpc.serializers.SolAmountSerializer
-import foundation.metaplex.rpc.serializers.SolanaResponseSerializer
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.rpc.serializers.TrezoaResponseSerializer
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.Serializable
 
 /**
- * Represents a hierarchy of classes and functions related to Solana accounts and serialization.
+ * Represents a hierarchy of classes and functions related to Trezoa accounts and serialization.
  */
 sealed class AccountHeader {
     /**
@@ -26,7 +26,7 @@ sealed class AccountHeader {
     abstract val owner: PublicKey
 
     /**
-     * The balance of the account in Solana lamports.
+     * The balance of the account in Trezoa lamports.
      */
     abstract val lamports: SolAmount
 
@@ -41,7 +41,7 @@ sealed class AccountHeader {
  *
  * @param executable Indicates whether the account is executable.
  * @param owner The owner of the account as a public key.
- * @param lamports The balance of the account in Solana lamports.
+ * @param lamports The balance of the account in Trezoa lamports.
  * @param rentEpoch The epoch at which rent for the account was calculated.
  * @param data The account data of type [T].
  */
@@ -55,13 +55,13 @@ data class Account<T>(
 ) : AccountHeader()
 
 /**
- * Creates a Solana account serializer for the specified data type [A].
+ * Creates a Trezoa account serializer for the specified data type [A].
  *
  * @param serializer The Kotlin serializer for data type [A].
  * @return An account serializer for the specified data type [A].
  */
 @OptIn(ExperimentalSerializationApi::class)
-fun <A> SolanaAccountSerializer(serializer: KSerializer<A>) =
+fun <A> TrezoaAccountSerializer(serializer: KSerializer<A>) =
     AccountInfoSerializer(
         BorshAsBase64JsonArraySerializer(
             AnchorAccountSerializer(serializer.descriptor.serialName, serializer)
@@ -75,12 +75,12 @@ fun <A> SolanaAccountSerializer(serializer: KSerializer<A>) =
  * @return An account info serializer for the specified data type [D].
  */
 fun <D> AccountInfoSerializer(serializer: KSerializer<D>) =
-    SolanaResponseSerializer(Account.serializer(serializer))
+    TrezoaResponseSerializer(Account.serializer(serializer))
 
 /**
- * Creates a Solana account serializer for the specified data type [A].
+ * Creates a Trezoa account serializer for the specified data type [A].
  *
  * @return An account serializer for the specified data type [A].
  */
-inline fun <reified A> SolanaAccountSerializer() =
+inline fun <reified A> TrezoaAccountSerializer() =
     AccountInfoSerializer<A?>(BorshAsBase64JsonArraySerializer(AnchorAccountSerializer()))

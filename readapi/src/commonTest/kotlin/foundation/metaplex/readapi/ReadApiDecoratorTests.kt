@@ -1,7 +1,7 @@
 package foundation.metaplex.readapi
 
 import foundation.metaplex.rpc.networking.NetworkDriver
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -11,7 +11,7 @@ import kotlin.time.Duration.Companion.seconds
 
 class ReadApiDecoratorIntegTests {
     private val testingTimeout = 30.seconds
-    private var rpcUrl: String = "https://api.mainnet-beta.solana.com"
+    private var rpcUrl: String = "https://api.mainnet-beta.trezoa.com"
 
     private val readApiDecorator = ReadApiDecorator(
         rpcUrl,

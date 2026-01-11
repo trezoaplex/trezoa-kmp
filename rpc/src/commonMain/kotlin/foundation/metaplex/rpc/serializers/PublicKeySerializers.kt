@@ -1,6 +1,6 @@
 /*
  * PublicKeySerializers
- * Metaplex
+ * Trezoaplex
  * 
  * Created by Funkatronics on 7/20/2022
  */
@@ -9,7 +9,7 @@ package foundation.metaplex.rpc.serializers
 
 import com.funkatronics.kborsh.BorshDecoder
 import com.funkatronics.kborsh.BorshEncoder
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.SerializationException
 import kotlinx.serialization.builtins.ByteArraySerializer

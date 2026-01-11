@@ -32,18 +32,18 @@ kotlin {
         it.binaries.framework {
             baseName = "mplbubblegum"
             xcf.add(this)
-            export(project(":solana"))
+            export(project(":trezoa"))
         }
     }
 
     sourceSets {
         val commonMain by getting {
             dependencies {
-                api(project(mapOf("path" to ":solana")))
+                api(project(mapOf("path" to ":trezoa")))
                 implementation(libs.kotlinx.serialization.json)
                 implementation(libs.kborsh)
                 implementation(libs.buffer)
-                implementation(libs.web3solana)
+                implementation(libs.web3trezoa)
             }
         }
         val commonTest by getting {

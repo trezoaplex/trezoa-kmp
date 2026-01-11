@@ -14,11 +14,11 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "solana"
-include(":solana")
-include(":solanapublickeys")
+rootProject.name = "trezoa"
+include(":trezoa")
+include(":trezoapublickeys")
 include(":base58")
-include(":solanaeddsa")
+include(":trezoaeddsa")
 include(":amount")
 include(":readapi")
 include(":rpc")

@@ -1,4 +1,4 @@
-package foundation.metaplex.amount
+package foundation.trezoaplex.amount
 
 import com.ionspin.kotlin.bignum.integer.BigInteger
 import kotlin.test.Test
@@ -45,9 +45,9 @@ class AmountTests {
         val percentAmount = createAmount(1234, "%", 2)
         val usdAmount = createAmount(1536, "USD", 2)
         val gbpAmount = createAmount(4210, "GBP", 2)
-        val solAmount = createAmount(2_500_000_000, "SOL", 9)
+        val solAmount = createAmount(2_500_000_000, "TRZ", 9)
         val solAmountLeadingZeroDecimal =
-            createAmount(2_005_000_000, "SOL", 9)
+            createAmount(2_005_000_000, "TRZ", 9)
 
         assertEquals("12.34", amountToString(percentAmount))
         assertEquals("12.34%", displayAmount(percentAmount))
@@ -60,13 +60,13 @@ class AmountTests {
 
         assertEquals("2.500000000", amountToString(solAmount))
         assertEquals("2.50", amountToString(solAmount, 2))
-        assertEquals("SOL 2.500000000", displayAmount(solAmount))
-        assertEquals("SOL 2.50", displayAmount(solAmount, 2))
+        assertEquals("TRZ 2.500000000", displayAmount(solAmount))
+        assertEquals("TRZ 2.50", displayAmount(solAmount, 2))
 
         assertEquals("2.005000000",
             amountToString(solAmountLeadingZeroDecimal)
         )
-        assertEquals("SOL 2.005000000",
+        assertEquals("TRZ 2.005000000",
             displayAmount(solAmountLeadingZeroDecimal)
         )
     }
@@ -76,10 +76,10 @@ class AmountTests {
         amountEquals(usd(15.36), "USD 15.36")
         amountEquals(usd(15.36), "USD 15.36")
         amountEquals(createAmount(1536, "USD", 2), "USD 15.36")
-        amountEquals(sol(2.5), "SOL 2.500000000")
-        amountEquals(lamports(2_500_000_000), "SOL 2.500000000")
-        amountEquals(createAmount(2_500_000_000, "SOL", 9), "SOL 2.500000000")
-        amountEquals(createAmount(BigInteger(2_500_000_000), "SOL", 9), "SOL 2.500000000")
+        amountEquals(trz(2.5), "TRZ 2.500000000")
+        amountEquals(lamports(2_500_000_000), "TRZ 2.500000000")
+        amountEquals(createAmount(2_500_000_000, "TRZ", 9), "TRZ 2.500000000")
+        amountEquals(createAmount(BigInteger(2_500_000_000), "TRZ", 9), "TRZ 2.500000000")
     }
 
     @Test
@@ -94,30 +94,30 @@ class AmountTests {
 
     @Test
     fun testAddAndSubtractAmounts() {
-        val a = sol(1.5)
-        val b = lamports(4200000000) // 4.2 SOL
+        val a = trz(1.5)
+        val b = lamports(4200000000) // 4.2 TRZ
 
-        amountEquals(addAmounts(a, b), "SOL 5.700000000")
-        amountEquals(addAmounts(b, a), "SOL 5.700000000")
-        amountEquals(addAmounts(a, sol(1)), "SOL 2.500000000")
+        amountEquals(addAmounts(a, b), "TRZ 5.700000000")
+        amountEquals(addAmounts(b, a), "TRZ 5.700000000")
+        amountEquals(addAmounts(a, trz(1)), "TRZ 2.500000000")
 
-        amountEquals(subtractAmounts(a, b), "SOL -2.700000000")
-        amountEquals(subtractAmounts(b, a), "SOL 2.700000000")
+        amountEquals(subtractAmounts(a, b), "TRZ -2.700000000")
+        amountEquals(subtractAmounts(b, a), "TRZ 2.700000000")
         amountEquals(
             subtractAmounts(
                 a,
-                sol(1)
-            ), "SOL 0.500000000")
+                trz(1)
+            ), "TRZ 0.500000000")
     }
 
     @Test
     fun testCurrencyMismatchError() {
         val error = assertFailsWith<AmountErrors.AmountMismatchError> {
-            addAmounts(sol(1), usd(1))
+            addAmounts(trz(1), usd(1))
         }
 
         assertTrue(error is AmountErrors.AmountMismatchError)
-        assertEquals("SOL", error.left.identifier)
+        assertEquals("TRZ", error.left.identifier)
         assertEquals("USD", error.right.identifier)
         assertEquals("add", error.operation)
     }
@@ -126,57 +126,57 @@ class AmountTests {
     fun testMultiplyAndDivideAmounts() {
         amountEquals(
             multiplyAmount(
-                sol(1.5),
+                trz(1.5),
                 3
-            ), "SOL 4.500000000")
+            ), "TRZ 4.500000000")
         amountEquals(
             multiplyAmount(
-                sol(1.5),
+                trz(1.5),
                 3.78
-            ), "SOL 5.670000000")
+            ), "TRZ 5.670000000")
         amountEquals(
             multiplyAmount(
-                sol(1.5),
+                trz(1.5),
                 -1
-            ), "SOL -1.500000000")
+            ), "TRZ -1.500000000")
         amountEquals(
             multiplyAmount(
-                sol(1.5),
+                trz(1.5),
                 BigInteger(3)
-            ), "SOL 4.500000000")
+            ), "TRZ 4.500000000")
 
         amountEquals(
             divideAmount(
-                sol(1.5),
+                trz(1.5),
                 3
-            ), "SOL 0.500000000")
+            ), "TRZ 0.500000000")
         amountEquals(
             divideAmount(
-                sol(1.5),
+                trz(1.5),
                 9
-            ), "SOL 0.166666666")
+            ), "TRZ 0.166666666")
         amountEquals(
             divideAmount(
-                sol(1.5),
+                trz(1.5),
                 -1
-            ), "SOL -1.500000000")
+            ), "TRZ -1.500000000")
         amountEquals(
             divideAmount(
-                sol(1.5),
+                trz(1.5),
                 BigInteger(9)
-            ), "SOL 0.166666666")
+            ), "TRZ 0.166666666")
     }
 
     @Test
     fun testComparisonOperations() {
-        val a = sol(1.5)
-        val b = lamports(4200000000) // 4.2 SOL
+        val a = trz(1.5)
+        val b = lamports(4200000000) // 4.2 TRZ
 
         assertFalse(isEqualToAmount(a, b))
         assertTrue(
             isEqualToAmount(
                 a,
-                sol(1.5)
+                trz(1.5)
             )
         )
 
@@ -185,14 +185,14 @@ class AmountTests {
         assertFalse(
             isLessThanAmount(
                 a,
-                sol(1.5)
+                trz(1.5)
             )
         )
         assertTrue(isLessThanOrEqualToAmount(a, b))
         assertTrue(
             isLessThanOrEqualToAmount(
                 a,
-                sol(1.5)
+                trz(1.5)
             )
         )
 
@@ -201,14 +201,14 @@ class AmountTests {
         assertFalse(
             isGreaterThanAmount(
                 a,
-                sol(1.5)
+                trz(1.5)
             )
         )
         assertFalse(isGreaterThanOrEqualToAmount(a, b))
         assertTrue(
             isGreaterThanOrEqualToAmount(
                 a,
-                sol(1.5)
+                trz(1.5)
             )
         )
 
@@ -216,50 +216,50 @@ class AmountTests {
         assertFalse(isNegativeAmount(a))
         assertFalse(isZeroAmount(a))
 
-        assertTrue(isPositiveAmount(sol(0)))
-        assertFalse(isNegativeAmount(sol(0)))
-        assertTrue(isZeroAmount(sol(0)))
+        assertTrue(isPositiveAmount(trz(0)))
+        assertFalse(isNegativeAmount(trz(0)))
+        assertTrue(isZeroAmount(trz(0)))
 
-        assertFalse(isPositiveAmount(sol(-1)))
-        assertTrue(isNegativeAmount(sol(-1)))
-        assertFalse(isZeroAmount(sol(-1)))
+        assertFalse(isPositiveAmount(trz(-1)))
+        assertTrue(isNegativeAmount(trz(-1)))
+        assertFalse(isZeroAmount(trz(-1)))
     }
 
     @Test
     fun testComparisonWithTolerance() {
         assertFalse(
             isEqualToAmount(
-                sol(1.5),
-                sol(1.6)
+                trz(1.5),
+                trz(1.6)
             )
         )
         assertFalse(
             isEqualToAmount(
-                sol(1.5),
-                sol(1.6),
-                sol(0.01)
+                trz(1.5),
+                trz(1.6),
+                trz(0.01)
             )
         )
         assertTrue(
             isEqualToAmount(
-                sol(1.5),
-                sol(1.6),
-                sol(0.1)
+                trz(1.5),
+                trz(1.6),
+                trz(0.1)
             )
         )
         assertTrue(
             isEqualToAmount(
-                sol(1.5),
-                sol(1.6),
-                sol(0.2)
+                trz(1.5),
+                trz(1.6),
+                trz(0.2)
             )
         )
     }
 
     @Test
     fun testInstanceReturn() {
-        val a = sol(1.5)
-        val b = lamports(4200000000) // 4.2 SOL
+        val a = trz(1.5)
+        val b = lamports(4200000000) // 4.2 TRZ
 
         assertNotSame(a, addAmounts(a, b))
         assertNotSame(b, addAmounts(a, b))

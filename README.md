@@ -1,17 +1,17 @@
-# Kotlin Multiplatform SDK for Solana (KMP)
+# Kotlin Multiplatform SDK for Trezoa (KMP)
 
 ## Overview
 
-Welcome to the Kotlin Multiplatform SDK for Solana! This SDK leverages the power of Kotlin Multiplatform to enable developers to work with Solana blockchain across various platforms including Android, iOS Ecosystem, and the JVM. Utilizing this SDK, developers can create transactions, sign them using various signer modules, and interact with Solana through RPC calls with ease.
+Welcome to the Kotlin Multiplatform SDK for Trezoa! This SDK leverages the power of Kotlin Multiplatform to enable developers to work with Trezoa blockchain across various platforms including Android, iOS Ecosystem, and the JVM. Utilizing this SDK, developers can create transactions, sign them using various signer modules, and interact with Trezoa through RPC calls with ease.
 
 
 ## Features
 
 - **Cross-Platform**: Use a single codebase to target Android, iOS Ecosystem, and JVM.
-- **Create Transactions**: Construct and manage Solana transactions with ease.
+- **Create Transactions**: Construct and manage Trezoa transactions with ease.
 - **Sign with Signer**: Safely and securely sign your transactions with a robust signer module.
-- **Interact with RPC**: Facilitate communication with the Solana blockchain through RPC calls. With a powerful serialization capabilities.
-- **Metaplex Read API**: Supports the Metaplex Read API extra rpc calls
+- **Interact with RPC**: Facilitate communication with the Trezoa blockchain through RPC calls. With a powerful serialization capabilities.
+- **Trezoaplex Read API**: Supports the Trezoaplex Read API extra rpc calls
 - **Keypair Generator**: Generate an EDDSA keypairs
 
 ## Getting Started
@@ -23,27 +23,27 @@ Ensure you have the Kotlin Multiplatform development environment set up. Refer t
 
 ### Modules
 
-We do support composability. Each module can be used alone or by referencing the main `solana` module. The modules we support:
+We do support composability. Each module can be used alone or by referencing the main `trezoa` module. The modules we support:
 
-- `:solana:` This module provides functionality and utilities for the Solana blockchain platform. This is the main module, and might be the only one you need to build on top. It exposes all the modules required to interact with solana.
+- `:trezoa:` This module provides functionality and utilities for the Trezoa blockchain platform. This is the main module, and might be the only one you need to build on top. It exposes all the modules required to interact with trezoa.
 
-- `:solanapublickeys:` This module handles public keys within the Solana ecosystem.
+- `:trezoapublickeys:` This module handles public keys within the Trezoa ecosystem.
 
 - `:base58:` This module encodes and decodes data in Base58 format.
 
-- `:solanaeddsa:` This module deals with Elliptic Curve Digital Signature Algorithm (EdDSA) cryptography specific to Solana. It also provides Keypair generation. Its the want you need if you need to generate a Offline Random Keypair.
+- `:trezoaeddsa:` This module deals with Elliptic Curve Digital Signature Algorithm (EdDSA) cryptography specific to Trezoa. It also provides Keypair generation. Its the want you need if you need to generate a Offline Random Keypair.
 
-- `:amount:` This module is used for managing numeric values, potentially within the context of financial transactions or cryptocurrency amounts. For example `lamports` or `sol`
+- `:amount:` This module is used for managing numeric values, potentially within the context of financial transactions or cryptocurrency amounts. For exatple `lamports` or `sol`
 
-- `:readapi:` This module is designed to consume Metaplex DAS Read API. Check the [documentation](https://github.com/metaplex-foundation/api-specifications).
+- `:readapi:` This module is designed to consume Trezoaplex DAS Read API. Check the [documentation](https://github.com/metaplex-foundation/api-specifications).
 
-- `:rpc:` This module provides functionality for making remote procedure calls (RPC) to interact with a blockchain Solana network.
+- `:rpc:` This module provides functionality for making remote procedure calls (RPC) to interact with a blockchain Trezoa network.
 
 - `:signer:` This module handles cryptographic signing and verifying operations, often used for secure transactions and authentication. Its just an interface.
 
-- `:mplbubblegum:` The purpose of this module is to mint and interact with compressed NFTs.
+- `:tplbubblegum:` The purpose of this module is to mint and interact with compressed NFTs.
 
-- `:mpltokenmetadata:` The purpose of this module is to interact with Metaplex Token Metadata program. 
+- `:tpltokenmetadata:` The purpose of this module is to interact with Trezoaplex Token Metadata program. 
 
 ### Installation
 
@@ -51,7 +51,7 @@ We do support composability. Each module can be used alone or by referencing the
 Import the SDK into your Kotlin Multiplatform project by adding the following dependency to your build.gradle.kts:
 
 ```kotlin
-implementation("foundation.metaplex:solana:$Version")
+itplementation("foundation.metaplex:trezoa:$Version")
 ```
 
 Our SDK is architecturally composable, allowing you to install only the dependencies necessary for your specific use case, which keeps your application optimized and resource-efficient. The library modules are available on **Maven**, facilitating easy integration into your Kotlin project.
@@ -59,7 +59,7 @@ Our SDK is architecturally composable, allowing you to install only the dependen
 For those focusing on RPC calling, you can choose to exclusively install modules pertinent to RPC interactions, promoting a clean and efficient codebase. Refer to our module documentation to understand the diverse range of modules available and how to selectively integrate them based on your requirements. This strategy ensures a lean development process, affording you the convenience of using only the tools you need, without the encumbrance of extraneous features.
 
 ```kotlin
-implementation("foundation.metaplex:rpc:$Version")
+itplementation("foundation.metaplex:rpc:$Version")
 ```
 
 Refer to the modules names to reference them individualy.
@@ -69,20 +69,20 @@ Refer to the modules names to reference them individualy.
 Import the SDK into your Android project by adding the following dependency to your build.gradle.kts:
 
 ```kotlin
-implementation("foundation.metaplex:solana:$Version")
+itplementation("foundation.metaplex:trezoa:$Version")
 ```
 
 #### iOS/MacOS in Xcode
 
-By using KMP we got iOS/MacOs for free. We think that KMP is the future of developing solana sdks since it solves the performance problem and makes a good enough sdk for swift. Its far better than a RN or flutter counterparts since it uses actual Native Code.
+By using KMP we got iOS/MacOs for free. We think that KMP is the future of developing trezoa sdks since it solves the performance problem and makes a good enough sdk for swift. Its far better than a RN or flutter counterparts since it uses actual Native Code.
 
-Its important to notice that the fat binary is not swift-first. You can still use [pure swift sdk](https://github.com/metaplex-foundation/Solana.Swift). But progress is coming along KMP that I am confident that this version will become the more complete version.
+Its important to notice that the fat binary is not swift-first. You can still use [pure swift sdk](https://github.com/metaplex-foundation/Trezoa.Swift). But progress is coming along KMP that I am confident that this version will become the more cotplete version.
 
-This libraries prebuilds and deploys xcframeworks (fat binaries). To use them you can check the [release section and download](https://github.com/metaplex-foundation/solana-kmp/releases) the one you need. 
+This libraries prebuilds and deploys xcframeworks (fat binaries). To use them you can check the [release section and download](https://github.com/metaplex-foundation/trezoa-kmp/releases) the one you need. 
 
 They are provided in zip format. When unzipped a fat binary is available. Just drag and drop it in your Xcode Project. It can be possible to use it with SPM.  Currently we dont provide sha256 hashes.
 
-Using `solana.xcframework` maybe sufficient for most projects.
+Using `trezoa.xcframework` maybe sufficient for most projects.
 
 [<img src="images/xcframework-navigation.jpg" width="250"/>](images/xcframework-navigation.jpg)
 
@@ -92,7 +92,7 @@ If you don`t trust the prebuilds you are allow to build them locally. By running
 
 or for specific module
 
-```./gradlew solana:buildReleaseXCFramework```
+```./gradlew trezoa:buildReleaseXCFramework```
 
 **Important:** API support callbacks and async/await. For the second **only** @MainActor scope is supported. Main Actor can be validated `Thread.current.isMainThread`.
 
@@ -100,17 +100,17 @@ or for specific module
 
 #### RPC
 
-RPC a provide the implementation for the RpcInterface. Its possible to call the most important rpc calls. First we need to configure the RPC endpoints.
+RPC a provide the itplementation for the RpcInterface. Its possible to call the most important rpc calls. First we need to configure the RPC endpoints.
 
 ##### Koltin 
 ```kotlin
-val rpcUrl: String = "https://api.mainnet-beta.solana.com"
+val rpcUrl: String = "https://api.mainnet-beta.trezoa.com"
 val rpc = RPC(rpcUrl)
 ```
 
 ##### Swift 
 ```swift
-let rpcURL = "https://api.mainnet-beta.solana.com"
+let rpcURL = "https://api.mainnet-beta.trezoa.com"
 let driver = NetworkDriver(httpClient: NetworkingClientKt.NetworkClient())
 let rpc = RPC(
     rpcUrl: rpcURL,
@@ -137,7 +137,7 @@ rpc.getSlot(configuration: nil) { slot, error in
 ```
 
 
-##### GetAccountInfo Example
+##### GetAccountInfo Exatple
 
 ```kotlin
 val randomPublicKey = PublicKey("9VHphpWFmUxVHxzWyeYJYYbQADWZ7X6PLzyWER8Lc3k2")
@@ -154,7 +154,7 @@ val metadata = rpc.getAccountInfo(
 
 ##### Interface
 
-This is the RPC interface. Its possible to implement and alternative Interface. 
+This is the RPC interface. Its possible to itplement and alternative Interface. 
 
 ```kotlin
 interface RpcInterface {
@@ -207,12 +207,12 @@ interface RpcInterface {
 
 #### Transactions
 
-Create transactions using the TransactionBuilder class which facilitates the creation of Solana transactions in a Kotlin-friendly way.
+Create transactions using the TransactionBuilder class which facilitates the creation of Trezoa transactions in a Kotlin-friendly way.
 
 ##### Kotlin 
 ```kotlin
 val memo = "Other Test memo"
-val transaction: Transaction = SolanaTransactionBuilder()
+val transaction: Transaction = TrezoaTransactionBuilder()
     .addInstruction(
         writeUtf8(
             signer().publicKey,
@@ -231,7 +231,7 @@ let memoInstruction = MemoProgram.shared.writeUtf8(
     account: signer().publicKey, 
     memo: memo
 )
-let transaction: = SolanaTransactionBuilder()
+let transaction: = TrezoaTransactionBuilder()
     .addInstruction(
         transactionInstruction: 
             memoInstruction
@@ -247,19 +247,19 @@ Use the signer module to securely sign your transactions with the necessary cred
 
 ##### Kotlin 
 ```kotlin
-class SolanaKeypair(
+class TrezoaKeypair(
     override val publicKey: PublicKey,
     override val secretKey: ByteArray
 ) : Keypair
 
 class HotSigner(private val keyPair: Keypair) : Signer {
     override val publicKey: PublicKey = keyPair.publicKey
-    override suspend fun signMessage(message: ByteArray): ByteArray = SolanaEddsa.sign(message, keyPair)
+    override suspend fun signMessage(message: ByteArray): ByteArray = TrezoaEddsa.sign(message, keyPair)
 }
 ```
 ##### Swift
 ```swift
-class SolanaKeypair: Keypair {
+class TrezoaKeypair: Keypair {
     var publicKey: PublicKey
     var secretKey: KotlinByteArray
 
@@ -275,7 +275,7 @@ class HotSigner: Signer {
         self.keypair = keypair
     }
     func signMessage(message: KotlinByteArray) async throws -> KotlinByteArray {
-        return try await SolanaEddsa.shared.sign(message: message, keypair: self.keypair)
+        return try await TrezoaEddsa.shared.sign(message: message, keypair: self.keypair)
     }
     
     var publicKey: PublicKey {
@@ -284,9 +284,9 @@ class HotSigner: Signer {
 }
 ```
 
-## More Examples
+## More Exatples
 
-KMP can be hard to inferred directly. Especially extensions, static methods and companion/shared objects. Here is a good example of an implementation for a signer using the HotSigner implementation previously developed.
+KMP can be hard to inferred directly. Especially extensions, static methods and companion/shared objects. Here is a good exatple of an itplementation for a signer using the HotSigner itplementation previously developed.
 
 ### Keypair and signers
 
@@ -296,17 +296,17 @@ Generate a PublicKey from a Base58 Private key.
 ```kotlin
 val privateKey = "4Z7cXSyeFR8wNGMVXUE1TwtKn5D5Vu7FzEv69dokLv7KrQk7h6pu4LF8ZRR9yQBhc7uSM6RTTZtU1fmaxiNrxXrs".decodeBase58().copyOfRange(0, 32)
 
-val k = SolanaEddsa.createKeypairFromSecretKey(privateKey)
-val signer = HotSigner(SolanaKeypair(k.publicKey, k.secretKey))
+val k = TrezoaEddsa.createKeypairFromSecretKey(privateKey)
+val signer = HotSigner(TrezoaKeypair(k.publicKey, k.secretKey))
 ```
 
 ##### Swift 
 ```swift 
 let decoded = try Base58Kt.decodeBase58("4Z7cXSyeFR8wNGMVXUE1TwtKn5D5Vu7FzEv69dokLv7KrQk7h6pu4LF8ZRR9yQBhc7uSM6RTTZtU1fmaxiNrxXrs")
 let privateKey = decoded.toData().subdata(in: 0..<32)
-let k = try await SolanaEddsa.shared.createKeypairFromSecretKey(secretKey: NSDataByteArrayKt.toByteArray(privateKey))
+let k = try await TrezoaEddsa.shared.createKeypairFromSecretKey(secretKey: NSDataByteArrayKt.toByteArray(privateKey))
 
-let signer = HotSigner(keypair: SolanaKeypair(publicKey: k.publicKey, secretKey: k.secretKey))
+let signer = HotSigner(keypair: TrezoaKeypair(publicKey: k.publicKey, secretKey: k.secretKey))
 ```
 
 ### Memo transaction
@@ -315,12 +315,12 @@ Write to a memo using the Memo program.
 
 ```kotlin
 // Configure RPC
-val rpcUrl = "https://api.devnet.solana.com/"
+val rpcUrl = "https://api.devnet.trezoa.com/"
 val rpc = RPC(rpcUrl)
 
 val blockhash = rpc.getLatestBlockhash(null)
 val memo = "Other Test memo"
-val transaction: Transaction = SolanaTransactionBuilder()
+val transaction: Transaction = TrezoaTransactionBuilder()
     .addInstruction(
         writeUtf8(
                 signer.publicKey,
@@ -337,7 +337,7 @@ val transactionSignature = rpc.sendTransaction(serializedTransaction, null)
 
 ```swift
 // Configure RPC
-let rpcURL = "https://api.devnet.solana.com/"
+let rpcURL = "https://api.devnet.trezoa.com/"
 let rpc = RPC(
     rpcUrl: self.rpcURL,
     httpNetworkDriver: NetworkDriver(httpClient: NetworkingClientKt.NetworkClient())
@@ -345,7 +345,7 @@ let rpc = RPC(
 
 let blockHash = try await rpc!.getLatestBlockhash(configuration: nil)
 let memo = "Other Test memo"
-let transaction = try await SolanaTransactionBuilder()
+let transaction = try await TrezoaTransactionBuilder()
     .addInstruction(
         transactionInstruction: MemoProgram.shared.writeUtf8(
             account: signer.publicKey,
@@ -367,7 +367,7 @@ let transactionSignature = try await rpc!.sendTransaction(
 
 ### Read API
 
-Read Api `getAssetsByOwner` example
+Read Api `getAssetsByOwner` exatple
 
 ```kotlin
 val randomPublicKey = PublicKey("Geh5Ss5knQGym81toYGXDbH3MFU2JCMK7E4QyeBHor1b")
@@ -392,5 +392,5 @@ assert(assets.total > 0)
 ```
 
 ### License
-This project is licensed under the Metaplex License. See the [LICENSE](LICENSE.txt) file for details.
+This project is licensed under the Trezoaplex License. See the [LICENSE](LICENSE.txt) file for details.
 

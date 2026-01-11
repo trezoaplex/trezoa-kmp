@@ -1,10 +1,10 @@
 //
 // Errors
-// Metaplex
+// Trezoaplex
 //
 // This code was generated locally by Funkatronics on 2023-07-18
 //
-package foundation.metaplex.mpltokenmetadata.generated
+package foundation.trezoaplex.mpltokenmetadata.generated
 
 import kotlin.Int
 import kotlin.String
@@ -921,7 +921,7 @@ class MissingTokenAccount : TokenMetadataError {
 class MissingSplTokenProgram : TokenMetadataError {
     override val code: Int = 149
 
-    override val message: String = "Missing SPL token program"
+    override val message: String = "Missing TPL token program"
 }
 
 class MissingAuthorizationRulesProgram : TokenMetadataError {

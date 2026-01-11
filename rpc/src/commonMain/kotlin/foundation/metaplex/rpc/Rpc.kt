@@ -1,11 +1,11 @@
 package foundation.metaplex.rpc
 
-import com.solana.networking.HttpNetworkDriver
-import com.solana.networking.Rpc20Driver
-import com.solana.rpccore.JsonRpc20Request
-import com.solana.rpccore.get
+import com.trezoa.networking.HttpNetworkDriver
+import com.trezoa.networking.Rpc20Driver
+import com.trezoa.rpccore.JsonRpc20Request
+import com.trezoa.rpccore.get
 import foundation.metaplex.rpc.networking.NetworkDriver
-import foundation.metaplex.rpc.serializers.SolanaResponseSerializer
+import foundation.metaplex.rpc.serializers.TrezoaResponseSerializer
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.builtins.ListSerializer
@@ -21,7 +21,7 @@ import kotlin.native.ObjCName
 import kotlin.random.Random
 import kotlin.random.nextUInt
 
-import com.solana.publickey.SolanaPublicKey as PublicKey
+import com.trezoa.publickey.TrezoaPublicKey as PublicKey
 
 /**
  * Represents an RPC client for making remote procedure calls to a specified RPC server.
@@ -135,7 +135,7 @@ class RPC(
         val rpcDriver = Rpc20Driver(rpcUrl, httpNetworkDriver)
 
         return rpcDriver.get(rpcRequest,
-            SolanaResponseSerializer(
+            TrezoaResponseSerializer(
                 ListSerializer(
                     Account.serializer(
                         serializer
@@ -146,7 +146,7 @@ class RPC(
     }
 
     /**
-     * Retrieves a list of all accounts associated with the specified program ID from the Solana blockchain.
+     * Retrieves a list of all accounts associated with the specified program ID from the Trezoa blockchain.
      *
      * This method allows for fetching all accounts associated with a particular program ID, which might include
      * various types of information such as account balances, associated data, etc. This method can be particularly
@@ -196,7 +196,7 @@ class RPC(
 
         // Execute the RPC request and deserialize the response using the provided serializer
         return rpcDriver.get(rpcRequest,
-            SolanaResponseSerializer(
+            TrezoaResponseSerializer(
                 ListSerializer(
                     Account.serializer(
                         serializer
@@ -208,7 +208,7 @@ class RPC(
 
 
     /**
-     * Sends a serialized transaction to the Solana blockchain.
+     * Sends a serialized transaction to the Trezoa blockchain.
      *
      * @param transaction The serialized transaction to be sent.
      * @param configuration An optional configuration to customize how the transaction is sent.
@@ -254,7 +254,7 @@ class RPC(
     }
 
     /**
-     * Retrieves the latest blockhash from the Solana blockchain, along with the associated expiry block height.
+     * Retrieves the latest blockhash from the Trezoa blockchain, along with the associated expiry block height.
      *
      * @param configuration An optional configuration to customize the RPC request.
      *                     Defaults to null, indicating the default configuration will be used.
@@ -288,12 +288,12 @@ class RPC(
 
         // Execute the RPC request and deserialize the response using the provided serializer
         return rpcDriver.get(
-            rpcRequest, SolanaResponseSerializer(BlockhashWithExpiryBlockHeight.serializer())
+            rpcRequest, TrezoaResponseSerializer(BlockhashWithExpiryBlockHeight.serializer())
         ).getOrThrow()!!
     }
 
     /**
-     * Retrieves the current slot from the Solana blockchain.
+     * Retrieves the current slot from the Trezoa blockchain.
      *
      * @param configuration An optional configuration to customize the RPC request.
      *                     Defaults to null, indicating the default configuration will be used.
@@ -330,7 +330,7 @@ class RPC(
     }
 
     /**
-     * Retrieves the minimum balance required to make account rent exempt from the Solana blockchain.
+     * Retrieves the minimum balance required to make account rent exempt from the Trezoa blockchain.
      *
      * @param usize the Account's data length
      * @return An object containing the minimum balance required to make account rent exempt.
@@ -362,7 +362,7 @@ class RPC(
     }
 
     /**
-     * Retrieves the balance of the account of provided Pubkey from the Solana blockchain.
+     * Retrieves the balance of the account of provided Pubkey from the Trezoa blockchain.
      *
      * @param Pubkey of account to query, as base-58 encoded string
      * @return The balance of the account of provided Pubkey
@@ -394,12 +394,12 @@ class RPC(
 
         val rpcDriver = Rpc20Driver(rpcUrl, httpNetworkDriver)
         return rpcDriver.get(
-            rpcRequest, SolanaResponseSerializer(Long.serializer()))
+            rpcRequest, TrezoaResponseSerializer(Long.serializer()))
             .getOrThrow()!!
     }
 
     /**
-     * Requests an airdrop of tokens to the specified account on the Solana blockchain.
+     * Requests an airdrop of tokens to the specified account on the Trezoa blockchain.
      *
      * @param configuration The configuration for the airdrop request.
      * @return A transaction signature representing the result of the airdrop request.

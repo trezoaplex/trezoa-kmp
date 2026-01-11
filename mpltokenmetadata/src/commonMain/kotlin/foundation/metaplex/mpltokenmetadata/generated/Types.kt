@@ -1,6 +1,6 @@
 //
 // Types
-// Metaplex
+// Trezoaplex
 //
 // This code was generated locally by Funkatronics on 2023-07-18
 //
@@ -9,7 +9,7 @@
 package foundation.metaplex.mpltokenmetadata.generated
 
 import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlin.Boolean
 import kotlin.ByteArray
 import kotlin.String

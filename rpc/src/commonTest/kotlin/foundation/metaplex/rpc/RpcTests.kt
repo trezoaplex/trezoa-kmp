@@ -3,7 +3,7 @@ package foundation.metaplex.rpc
 import foundation.metaplex.rpc.serializers.BorshAsBase64JsonArraySerializer
 import foundation.metaplex.rpc.serializers.Key
 import foundation.metaplex.rpc.serializers.Metadata
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -12,7 +12,7 @@ import kotlin.test.assertNotNull
 import kotlin.test.assertTrue
 
 class RpcIntegTests {
-    private var rpcUrl: String = "https://api.mainnet-beta.solana.com"
+    private var rpcUrl: String = "https://api.mainnet-beta.trezoa.com"
 
     @Test
     fun testActualGetAccountInfo() = runTest {
@@ -89,7 +89,7 @@ class RpcIntegTests {
     /* This is heavily rate limited.
     @Test
     fun testRequestAirdrop() = runTest {
-        val rpc = RPC("https://api.devnet.solana.com")
+        val rpc = RPC("https://api.devnet.trezoa.com")
         val signature = rpc.requestAirdrop(RpcRequestAirdropConfiguration(PublicKey("QqCCvshxtqMAL2CVALqiJB7uEeE5mjSPsseQdDzsRUo"), sol(0.1)))
         assertNotNull(signature)
     } */

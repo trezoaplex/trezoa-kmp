@@ -2,7 +2,7 @@ package foundation.metaplex.rpc
 
 
 /**
- * Defines the available Solana clusters.
+ * Defines the available Trezoa clusters.
  * @category Utils — Cluster
  */
 sealed class Cluster {
@@ -27,16 +27,16 @@ sealed class Cluster {
 }
 
 val MAINNET_BETA_DOMAINS = listOf(
-    "api.mainnet-beta.solana.com",
+    "api.mainnet-beta.trezoa.com",
     "ssc-dao.genesysgo.net",
 )
 
 val DEVNET_DOMAINS = listOf(
-    "api.devnet.solana.com",
+    "api.devnet.trezoa.com",
     "psytrbhymqlkfrhudd.dev.genesysgo.net",
 )
 
-val TESTNET_DOMAINS = listOf("api.testnet.solana.com")
+val TESTNET_DOMAINS = listOf("api.testnet.trezoa.com")
 val LOCALNET_DOMAINS = listOf("localhost", "127.0.0.1")
 
 /**

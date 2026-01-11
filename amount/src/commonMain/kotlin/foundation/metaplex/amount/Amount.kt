@@ -1,4 +1,4 @@
-package foundation.metaplex.amount
+package foundation.trezoaplex.amount
 
 import com.ionspin.kotlin.bignum.integer.BigInteger
 import kotlin.experimental.ExperimentalObjCName
@@ -26,7 +26,7 @@ typealias AmountDecimals = Int
  *
  * Custom type parameters can be used to represent specific types of amounts.
  * For example:
- * - Amount<'SOL', 9> represents an amount of SOL in lamports.
+ * - Amount<'TRZ', 9> represents an amount of TRZ in lamports.
  * - Amount<'USD', 2> represents an amount of USD in cents.
  * - Amount<'%', 2> represents a percentage with 2 decimals.
  *
@@ -41,7 +41,7 @@ data class Amount<I : AmountIdentifier, D : AmountDecimals>(
 )
 
 /**
- * An amount of SOL represented using the lowest possible unit — i.e. lamports.
+ * An amount of TRZ represented using the lowest possible unit — i.e. lamports.
  * @category Utils — Amounts
  */
 typealias SolAmount = Amount<String, Int>
@@ -110,7 +110,7 @@ fun <D : AmountDecimals> percentAmount(
 }
 
 /**
- * Creates an amount of SPL tokens from the provided decimal value.
+ * Creates an amount of TPL tokens from the provided decimal value.
  * @category Utils — Amounts
  */
 fun <I : AmountIdentifier, D : AmountDecimals> tokenAmount(
@@ -142,21 +142,21 @@ fun <I : AmountIdentifier, D : AmountDecimals> tokenAmount(
  * @category Utils — Amounts
  */
 fun lamports(lamports: BigInteger): SolAmount =
-    createAmount(lamports, "SOL", 9)
+    createAmount(lamports, "TRZ", 9)
 fun lamports(lamports: Int): SolAmount =
-    createAmount(BigInteger(lamports), "SOL", 9)
+    createAmount(BigInteger(lamports), "TRZ", 9)
 fun lamports(lamports: Long): SolAmount =
-    createAmount(BigInteger(lamports), "SOL", 9)
+    createAmount(BigInteger(lamports), "TRZ", 9)
 
 /**
- * Creates a SolAmount from the provided decimal value in SOL.
+ * Creates a SolAmount from the provided decimal value in TRZ.
  * @category Utils — Amounts
  */
-fun sol(sol: Int): SolAmount {
-    return sol(sol.toDouble())
+fun trz(trz: Int): SolAmount {
+    return trz(trz.toDouble())
 }
-fun sol(sol: Double): SolAmount {
-    return createAmountFromDecimals(sol, "SOL", 9)
+fun trz(trz: Double): SolAmount {
+    return createAmountFromDecimals(trz, "TRZ", 9)
 }
 
 /**
@@ -202,7 +202,7 @@ fun <I : AmountIdentifier, D : AmountDecimals> assertAmount(
  * @category Utils — Amounts
  */
 fun assertSolAmount(actual: Amount<*, *>) {
-    assertAmount(actual, "SOL", 9)
+    assertAmount(actual, "TRZ", 9)
 }
 
 /**

@@ -7,7 +7,7 @@ import kotlinx.serialization.Serializable
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName
 
-import com.solana.publickey.SolanaPublicKey as PublicKey
+import com.trezoa.publickey.TrezoaPublicKey as PublicKey
 
 /**
  * Represents an interface for making remote procedure calls (RPC).
@@ -100,7 +100,7 @@ interface RpcInterface {
     ): ULong
 
     /**
-     * Requests an airdrop of tokens to the specified account on the Solana blockchain.
+     * Requests an airdrop of tokens to the specified account on the Trezoa blockchain.
      *
      * @param configuration The configuration for the airdrop request.
      * @return A transaction signature representing the result of the airdrop request.

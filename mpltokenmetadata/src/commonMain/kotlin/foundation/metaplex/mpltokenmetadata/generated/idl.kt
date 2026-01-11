@@ -1,11 +1,11 @@
 /*
  * idl
- * Metaplex
+ * Trezoaplex
  * 
  * Created by Funkatronics on 9/29/2022
  */
 
-package foundation.metaplex.mpltokenmetadata.generated
+package foundation.trezoaplex.mpltokenmetadata.generated
 
 val tokenMetadataJson = """
     {
@@ -1648,7 +1648,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program"
+              "desc": "TPL Token Program"
             },
             {
               "name": "collectionMetadata",
@@ -2075,7 +2075,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program"
+              "desc": "TPL Token Program"
             }
           ],
           "args": [],
@@ -2395,7 +2395,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program"
+              "desc": "TPL Token Program"
             }
           ],
           "args": [
@@ -2468,7 +2468,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token program"
+              "desc": "TPL Token program"
             }
           ],
           "args": [
@@ -2562,13 +2562,13 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token program"
+              "desc": "TPL Token program"
             },
             {
               "name": "splAtaProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Associated Token Account program"
+              "desc": "TPL Associated Token Account program"
             },
             {
               "name": "authorizationRulesProgram",
@@ -2676,7 +2676,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program",
+              "desc": "TPL Token Program",
               "optional": true
             },
             {
@@ -2785,7 +2785,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program",
+              "desc": "TPL Token Program",
               "optional": true
             },
             {
@@ -2887,7 +2887,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program",
+              "desc": "TPL Token Program",
               "optional": true
             },
             {
@@ -2989,7 +2989,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program",
+              "desc": "TPL Token Program",
               "optional": true
             },
             {
@@ -3100,7 +3100,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program"
+              "desc": "TPL Token Program"
             },
             {
               "name": "authorizationRulesProgram",
@@ -3212,13 +3212,13 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program"
+              "desc": "TPL Token Program"
             },
             {
               "name": "splAtaProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Associated Token Account program"
+              "desc": "TPL Associated Token Account program"
             },
             {
               "name": "authorizationRulesProgram",
@@ -3402,7 +3402,7 @@ val tokenMetadataJson = """
               "name": "splTokenProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Token Program",
+              "desc": "TPL Token Program",
               "optional": true
             },
             {
@@ -3687,7 +3687,7 @@ val tokenMetadataJson = """
               "name": "splAtaProgram",
               "isMut": false,
               "isSigner": false,
-              "desc": "SPL Associated Token Account program"
+              "desc": "TPL Associated Token Account program"
             },
             {
               "name": "sysvarInstructions",
@@ -6547,7 +6547,7 @@ val tokenMetadataJson = """
         {
           "code": 149,
           "name": "MissingSplTokenProgram",
-          "msg": "Missing SPL token program"
+          "msg": "Missing TPL token program"
         },
         {
           "code": 150,

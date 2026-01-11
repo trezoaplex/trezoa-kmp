@@ -39,7 +39,7 @@ kotlin {
     sourceSets {
         val commonMain by getting {
             dependencies {
-                implementation(project(mapOf("path" to ":solanapublickeys")))
+                implementation(project(mapOf("path" to ":trezoapublickeys")))
                 implementation(project(mapOf("path" to ":rpc")))
                 implementation(libs.ktor.client.core)
                 implementation(libs.kotlinx.serialization.json)

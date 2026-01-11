@@ -1,4 +1,4 @@
-package foundation.metaplex.rpc.serializers
+package foundation.trezoaplex.rpc.serializers
 
 import diglol.crypto.Hash
 import kotlinx.coroutines.runBlocking
@@ -56,11 +56,11 @@ open class ByteDiscriminatorSerializer<T>(discriminator: Byte, serializer: KSeri
     : DiscriminatorSerializer<T>(byteArrayOf(discriminator), serializer)
 
 /**
- * An open class that specializes DiscriminatorSerializer for anchor-based discriminators.
+ * An open class that specializes DiscriminatorSerializer for trezoa-based discriminators.
  *
  * The discriminator is defined by the first 8 bytes of the Sha256 hash of the account's
  * Rust identifier --i.e., the struct type name-- and ensures no account can be substituted for
- * another. It lets Anchor know what type of account it should deserialize the data as.
+ * another. It lets Trezoa know what type of account it should deserialize the data as.
  *
  * @param namespace A String representing the namespace.
  * @param ixName A String representing the ixName.

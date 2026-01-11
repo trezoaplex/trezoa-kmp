@@ -3,7 +3,7 @@
 package foundation.metaplex.mplbubblegum.generated.bubblegum
 
 import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlin.Boolean
 import kotlin.String
 import kotlin.UByte

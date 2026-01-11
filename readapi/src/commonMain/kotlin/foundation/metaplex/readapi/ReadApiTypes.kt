@@ -1,7 +1,7 @@
 package foundation.metaplex.readapi
 
 import foundation.metaplex.rpc.serializers.PublicKeyAsStringSerializer
-import foundation.metaplex.solanapublickeys.PublicKey
+import foundation.metaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.*
 

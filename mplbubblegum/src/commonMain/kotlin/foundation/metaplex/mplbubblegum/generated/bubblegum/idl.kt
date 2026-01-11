@@ -1,5 +1,5 @@
 
-package foundation.metaplex.mplbubblegum.generated.bubblegum
+package foundation.trezoaplex.mplbubblegum.generated.bubblegum
 
 
 val bubblegumJson = """
@@ -1987,7 +1987,7 @@ val bubblegumJson = """
   ],
   "metadata": {
     "address": "BGUMAp9Gq7iTEuizy4pqaxsTyUCBK68MDfK752saRPUY",
-    "origin": "anchor",
+    "origin": "trezoa",
     "binaryVersion": "0.27.0",
     "libVersion": "0.28.0"
   }

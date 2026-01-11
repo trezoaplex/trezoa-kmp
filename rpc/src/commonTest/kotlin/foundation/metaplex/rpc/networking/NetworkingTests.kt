@@ -1,6 +1,6 @@
 package foundation.metaplex.rpc.networking
 
-import com.solana.networking.HttpRequest
+import com.trezoa.networking.HttpRequest
 import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.test.assertNotNull
@@ -17,7 +17,7 @@ class NetworkingTests {
     fun testNetworkingHttpRequest() = runTest {
         val networkDriver = NetworkDriver()
         val request = MockHttpRequest(
-            "https://api.mainnet-beta.solana.com/",
+            "https://api.mainnet-beta.trezoa.com/",
             "get",
             mapOf("html" to "Content-Type"),
             "echo"
