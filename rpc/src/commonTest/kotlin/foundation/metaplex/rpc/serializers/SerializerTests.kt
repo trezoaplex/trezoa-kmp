@@ -1,11 +1,11 @@
-package foundation.metaplex.rpc.serializers
+package foundation.trezoaplex.rpc.serializers
 
 import com.funkatronics.kborsh.Borsh
 import com.trezoa.rpccore.Rpc20Response
-import foundation.metaplex.rpc.Account
-import foundation.metaplex.rpc.AccountInfoSerializer
-import foundation.metaplex.rpc.RpcGetAccountInfoConfiguration
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.Account
+import foundation.trezoaplex.rpc.AccountInfoSerializer
+import foundation.trezoaplex.rpc.RpcGetAccountInfoConfiguration
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.builtins.ListSerializer

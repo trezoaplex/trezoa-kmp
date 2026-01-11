@@ -62,7 +62,7 @@ kotlin {
 }
 
 android {
-    namespace = "foundation.metaplex.readapi"
+    namespace = "foundation.trezoaplex.readapi"
     compileSdk = 33
     defaultConfig {
         minSdk = 24

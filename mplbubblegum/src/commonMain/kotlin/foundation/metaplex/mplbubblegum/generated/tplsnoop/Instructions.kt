@@ -1,10 +1,10 @@
-package foundation.metaplex.mplbubblegum.generated.splsnoop
+package foundation.trezoaplex.mplbubblegum.generated.splsnoop
 
 import com.funkatronics.kborsh.Borsh
-import foundation.metaplex.rpc.serializers.AnchorInstructionSerializer
-import foundation.metaplex.trezoa.transactions.AccountMeta
-import foundation.metaplex.trezoa.transactions.TransactionInstruction
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.AnchorInstructionSerializer
+import foundation.trezoaplex.trezoa.transactions.AccountMeta
+import foundation.trezoaplex.trezoa.transactions.TransactionInstruction
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.Serializable
 import kotlin.ByteArray
 

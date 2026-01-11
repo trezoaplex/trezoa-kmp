@@ -55,7 +55,7 @@ kotlin {
 }
 
 android {
-    namespace = "foundation.metaplex.mpltokenmetadata"
+    namespace = "foundation.trezoaplex.mpltokenmetadata"
     compileSdk = 33
     defaultConfig {
         minSdk = 24

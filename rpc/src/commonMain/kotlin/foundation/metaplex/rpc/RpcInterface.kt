@@ -1,6 +1,6 @@
-package foundation.metaplex.rpc
+package foundation.trezoaplex.rpc
 
-import foundation.metaplex.amount.SolAmount
+import foundation.trezoaplex.amount.SolAmount
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

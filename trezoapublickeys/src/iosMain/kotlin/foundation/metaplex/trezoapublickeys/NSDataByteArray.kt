@@ -1,4 +1,4 @@
-package foundation.metaplex.trezoapublickeys
+package foundation.trezoaplex.trezoapublickeys
 
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.memScoped

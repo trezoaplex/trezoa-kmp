@@ -1,4 +1,4 @@
-package foundation.metaplex.amount
+package foundation.trezoaplex.amount
 
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName

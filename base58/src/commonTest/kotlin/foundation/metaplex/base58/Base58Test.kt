@@ -1,4 +1,4 @@
-package foundation.metaplex.base58
+package foundation.trezoaplex.base58
 
 import diglol.encoding.decodeHexToBytes
 import kotlinx.coroutines.runBlocking

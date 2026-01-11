@@ -4,7 +4,7 @@
 //
 // This code was generated locally by Funkatronics on 2023-09-11
 //
-package foundation.metaplex.mplbubblegum.generated.splaccountcompression
+package foundation.trezoaplex.mplbubblegum.generated.splaccountcompression
 
 import kotlin.Int
 import kotlin.String

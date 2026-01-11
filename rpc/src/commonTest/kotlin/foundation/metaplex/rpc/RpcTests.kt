@@ -1,9 +1,9 @@
-package foundation.metaplex.rpc
+package foundation.trezoaplex.rpc
 
-import foundation.metaplex.rpc.serializers.BorshAsBase64JsonArraySerializer
-import foundation.metaplex.rpc.serializers.Key
-import foundation.metaplex.rpc.serializers.Metadata
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.BorshAsBase64JsonArraySerializer
+import foundation.trezoaplex.rpc.serializers.Key
+import foundation.trezoaplex.rpc.serializers.Metadata
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.test.assertEquals

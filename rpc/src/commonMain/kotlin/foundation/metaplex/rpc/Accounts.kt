@@ -1,12 +1,12 @@
-package foundation.metaplex.rpc
+package foundation.trezoaplex.rpc
 
-import foundation.metaplex.amount.SolAmount
-import foundation.metaplex.rpc.serializers.AnchorAccountSerializer
-import foundation.metaplex.rpc.serializers.BorshAsBase64JsonArraySerializer
-import foundation.metaplex.rpc.serializers.PublicKeyAsStringSerializer
-import foundation.metaplex.rpc.serializers.SolAmountSerializer
-import foundation.metaplex.rpc.serializers.TrezoaResponseSerializer
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.amount.SolAmount
+import foundation.trezoaplex.rpc.serializers.AnchorAccountSerializer
+import foundation.trezoaplex.rpc.serializers.BorshAsBase64JsonArraySerializer
+import foundation.trezoaplex.rpc.serializers.PublicKeyAsStringSerializer
+import foundation.trezoaplex.rpc.serializers.SolAmountSerializer
+import foundation.trezoaplex.rpc.serializers.TrezoaResponseSerializer
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.Serializable

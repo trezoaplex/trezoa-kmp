@@ -1,4 +1,4 @@
-package foundation.metaplex.trezoaeddsa
+package foundation.trezoaplex.trezoaeddsa
 
 import com.trezoa.publickey.PublicKey
 import com.trezoa.publickey.TrezoaPublicKey

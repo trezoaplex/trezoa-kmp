@@ -1,4 +1,4 @@
-package foundation.metaplex.mplbubblegum.generated.splsnoop
+package foundation.trezoaplex.mplbubblegum.generated.splsnoop
 
 import kotlin.Int
 import kotlin.String

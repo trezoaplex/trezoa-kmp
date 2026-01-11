@@ -1,4 +1,4 @@
-package foundation.metaplex.rpc.serializers
+package foundation.trezoaplex.rpc.serializers
 
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.SerializationException

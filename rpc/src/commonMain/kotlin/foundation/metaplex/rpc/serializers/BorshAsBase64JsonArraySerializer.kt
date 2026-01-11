@@ -1,4 +1,4 @@
-package foundation.metaplex.rpc.serializers
+package foundation.trezoaplex.rpc.serializers
 
 import com.funkatronics.kborsh.BorshDecoder
 import com.funkatronics.kborsh.BorshEncoder

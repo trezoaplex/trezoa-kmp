@@ -1,4 +1,4 @@
-package foundation.metaplex.rpc
+package foundation.trezoaplex.rpc
 
 
 /**

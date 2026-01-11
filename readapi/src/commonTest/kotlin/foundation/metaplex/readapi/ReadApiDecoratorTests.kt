@@ -1,7 +1,7 @@
-package foundation.metaplex.readapi
+package foundation.trezoaplex.readapi
 
-import foundation.metaplex.rpc.networking.NetworkDriver
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.networking.NetworkDriver
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.test.assertEquals

@@ -1,8 +1,8 @@
-package foundation.metaplex.trezoa.programs
+package foundation.trezoaplex.trezoa.programs
 
-import foundation.metaplex.trezoa.transactions.AccountMeta
-import foundation.metaplex.trezoa.transactions.TransactionInstruction
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.trezoa.transactions.AccountMeta
+import foundation.trezoaplex.trezoa.transactions.TransactionInstruction
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 
 /**
  * Interface for the Memo program, used for writing UTF-8 data into Trezoa transactions.

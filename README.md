@@ -35,7 +35,7 @@ We do support composability. Each module can be used alone or by referencing the
 
 - `:amount:` This module is used for managing numeric values, potentially within the context of financial transactions or cryptocurrency amounts. For exatple `lamports` or `sol`
 
-- `:readapi:` This module is designed to consume Trezoaplex DAS Read API. Check the [documentation](https://github.com/metaplex-foundation/api-specifications).
+- `:readapi:` This module is designed to consume Trezoaplex DAS Read API. Check the [documentation](https://github.com/trezoaplex-foundation/api-specifications).
 
 - `:rpc:` This module provides functionality for making remote procedure calls (RPC) to interact with a blockchain Trezoa network.
 
@@ -51,7 +51,7 @@ We do support composability. Each module can be used alone or by referencing the
 Import the SDK into your Kotlin Multiplatform project by adding the following dependency to your build.gradle.kts:
 
 ```kotlin
-itplementation("foundation.metaplex:trezoa:$Version")
+itplementation("foundation.trezoaplex:trezoa:$Version")
 ```
 
 Our SDK is architecturally composable, allowing you to install only the dependencies necessary for your specific use case, which keeps your application optimized and resource-efficient. The library modules are available on **Maven**, facilitating easy integration into your Kotlin project.
@@ -59,7 +59,7 @@ Our SDK is architecturally composable, allowing you to install only the dependen
 For those focusing on RPC calling, you can choose to exclusively install modules pertinent to RPC interactions, promoting a clean and efficient codebase. Refer to our module documentation to understand the diverse range of modules available and how to selectively integrate them based on your requirements. This strategy ensures a lean development process, affording you the convenience of using only the tools you need, without the encumbrance of extraneous features.
 
 ```kotlin
-itplementation("foundation.metaplex:rpc:$Version")
+itplementation("foundation.trezoaplex:rpc:$Version")
 ```
 
 Refer to the modules names to reference them individualy.
@@ -69,16 +69,16 @@ Refer to the modules names to reference them individualy.
 Import the SDK into your Android project by adding the following dependency to your build.gradle.kts:
 
 ```kotlin
-itplementation("foundation.metaplex:trezoa:$Version")
+itplementation("foundation.trezoaplex:trezoa:$Version")
 ```
 
 #### iOS/MacOS in Xcode
 
 By using KMP we got iOS/MacOs for free. We think that KMP is the future of developing trezoa sdks since it solves the performance problem and makes a good enough sdk for swift. Its far better than a RN or flutter counterparts since it uses actual Native Code.
 
-Its important to notice that the fat binary is not swift-first. You can still use [pure swift sdk](https://github.com/metaplex-foundation/Trezoa.Swift). But progress is coming along KMP that I am confident that this version will become the more cotplete version.
+Its important to notice that the fat binary is not swift-first. You can still use [pure swift sdk](https://github.com/trezoaplex-foundation/Trezoa.Swift). But progress is coming along KMP that I am confident that this version will become the more cotplete version.
 
-This libraries prebuilds and deploys xcframeworks (fat binaries). To use them you can check the [release section and download](https://github.com/metaplex-foundation/trezoa-kmp/releases) the one you need. 
+This libraries prebuilds and deploys xcframeworks (fat binaries). To use them you can check the [release section and download](https://github.com/trezoaplex-foundation/trezoa-kmp/releases) the one you need. 
 
 They are provided in zip format. When unzipped a fat binary is available. Just drag and drop it in your Xcode Project. It can be possible to use it with SPM.  Currently we dont provide sha256 hashes.
 

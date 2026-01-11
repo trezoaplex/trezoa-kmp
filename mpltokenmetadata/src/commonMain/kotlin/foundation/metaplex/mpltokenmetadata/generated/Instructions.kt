@@ -4,13 +4,13 @@
 //
 // This code was generated locally by Funkatronics on 2023-07-18
 //
-package foundation.metaplex.mpltokenmetadata.generated
+package foundation.trezoaplex.mpltokenmetadata.generated
 
 import com.funkatronics.kborsh.Borsh
-import foundation.metaplex.rpc.serializers.ByteDiscriminatorSerializer
-import foundation.metaplex.trezoa.transactions.AccountMeta
-import foundation.metaplex.trezoa.transactions.TransactionInstruction
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.ByteDiscriminatorSerializer
+import foundation.trezoaplex.trezoa.transactions.AccountMeta
+import foundation.trezoaplex.trezoa.transactions.TransactionInstruction
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.Serializable
 
 object TokenMetadataInstructions {

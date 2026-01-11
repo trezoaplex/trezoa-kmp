@@ -54,7 +54,7 @@ kotlin {
 }
 
 android {
-    namespace = "foundation.metaplex.trezoapublickeys"
+    namespace = "foundation.trezoaplex.trezoapublickeys"
     compileSdk = 33
     defaultConfig {
         minSdk = 24

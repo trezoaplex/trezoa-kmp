@@ -1,4 +1,4 @@
-package foundation.metaplex.trezoa.transactions
+package foundation.trezoaplex.trezoa.transactions
 
 import com.metaplex.signer.Signer
 import kotlin.experimental.ExperimentalObjCName

@@ -1,4 +1,4 @@
-package foundation.metaplex.readapi
+package foundation.trezoaplex.readapi
 
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonElement

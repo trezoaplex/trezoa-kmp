@@ -1,4 +1,4 @@
-package foundation.metaplex.trezoa.util
+package foundation.trezoaplex.trezoa.util
 
 object Shortvec {
     fun decodeLength(bytes: ByteArray): Pair<Int, ByteArray> {

@@ -56,7 +56,7 @@ kotlin {
 }
 
 android {
-    namespace = "foundation.metaplex.mplbubblegum"
+    namespace = "foundation.trezoaplex.mplbubblegum"
     compileSdk = 33
     defaultConfig {
         minSdk = 24

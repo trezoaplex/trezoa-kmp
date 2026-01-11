@@ -1,13 +1,13 @@
-package foundation.metaplex.trezoa.transactions
+package foundation.trezoaplex.trezoa.transactions
 
 import com.ditchoom.buffer.PlatformBuffer
 import com.ditchoom.buffer.allocate
 import com.trezoa.publickey.PublicKey
 import com.trezoa.signer.Signer
-import foundation.metaplex.base58.decodeBase58
-import foundation.metaplex.base58.encodeToBase58String
-import foundation.metaplex.trezoa.util.Shortvec
-import foundation.metaplex.trezoaeddsa.TrezoaEddsa
+import foundation.trezoaplex.base58.decodeBase58
+import foundation.trezoaplex.base58.encodeToBase58String
+import foundation.trezoaplex.trezoa.util.Shortvec
+import foundation.trezoaplex.trezoaeddsa.TrezoaEddsa
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName
 

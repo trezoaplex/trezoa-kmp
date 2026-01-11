@@ -1,7 +1,7 @@
-package foundation.metaplex.readapi
+package foundation.trezoaplex.readapi
 
-import foundation.metaplex.rpc.serializers.PublicKeyAsStringSerializer
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.PublicKeyAsStringSerializer
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.*
 

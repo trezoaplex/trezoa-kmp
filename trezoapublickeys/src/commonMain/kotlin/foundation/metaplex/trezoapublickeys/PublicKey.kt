@@ -1,9 +1,9 @@
-package foundation.metaplex.trezoapublickeys
+package foundation.trezoaplex.trezoapublickeys
 
 import com.ditchoom.buffer.PlatformBuffer
 import com.ditchoom.buffer.allocate
 import com.trezoa.publickey.TrezoaPublicKey
-import foundation.metaplex.base58.decodeBase58
+import foundation.trezoaplex.base58.decodeBase58
 import diglol.crypto.Hash
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName

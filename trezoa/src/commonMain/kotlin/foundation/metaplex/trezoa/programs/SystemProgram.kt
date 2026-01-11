@@ -1,14 +1,14 @@
-package foundation.metaplex.trezoa.programs
+package foundation.trezoaplex.trezoa.programs
 
 import com.funkatronics.kborsh.BorshEncoder
 import com.trezoa.publickey.PublicKey
-import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.trezoa.transactions.AccountMeta
-import foundation.metaplex.trezoa.transactions.TransactionInstruction
+import foundation.trezoaplex.rpc.serializers.PublicKeyAs32ByteSerializer
+import foundation.trezoaplex.trezoa.transactions.AccountMeta
+import foundation.trezoaplex.trezoa.transactions.TransactionInstruction
 import kotlinx.serialization.builtins.ByteArraySerializer
 import kotlin.jvm.JvmStatic
 
-import foundation.metaplex.trezoapublickeys.PublicKey as TrezoaPublicKey
+import foundation.trezoaplex.trezoapublickeys.PublicKey as TrezoaPublicKey
 
 object SystemProgram : Program() {
     val PROGRAM_ID = TrezoaPublicKey("11111111111111111111111111111111")

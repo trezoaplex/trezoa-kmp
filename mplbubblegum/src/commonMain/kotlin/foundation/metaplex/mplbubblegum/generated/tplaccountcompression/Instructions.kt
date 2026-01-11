@@ -4,14 +4,14 @@
 //
 // This code was generated locally by Funkatronics on 2023-09-11
 //
-package foundation.metaplex.mplbubblegum.generated.splaccountcompression
+package foundation.trezoaplex.mplbubblegum.generated.splaccountcompression
 
 import com.funkatronics.kborsh.Borsh
-import foundation.metaplex.rpc.serializers.AnchorInstructionSerializer
-import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.trezoa.transactions.AccountMeta
-import foundation.metaplex.trezoa.transactions.TransactionInstruction
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.AnchorInstructionSerializer
+import foundation.trezoaplex.rpc.serializers.PublicKeyAs32ByteSerializer
+import foundation.trezoaplex.trezoa.transactions.AccountMeta
+import foundation.trezoaplex.trezoa.transactions.TransactionInstruction
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlin.UByte
 import kotlin.UInt
 import kotlin.collections.List

@@ -1,4 +1,4 @@
-package foundation.metaplex.mplbubblegum.generated.bubblegum
+package foundation.trezoaplex.mplbubblegum.generated.bubblegum
 
 import kotlin.Int
 import kotlin.String

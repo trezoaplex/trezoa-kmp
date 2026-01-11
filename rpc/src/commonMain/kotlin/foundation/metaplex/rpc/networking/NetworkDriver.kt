@@ -1,4 +1,4 @@
-package foundation.metaplex.rpc.networking
+package foundation.trezoaplex.rpc.networking
 
 import com.trezoa.networking.HttpNetworkDriver
 import com.trezoa.networking.HttpRequest

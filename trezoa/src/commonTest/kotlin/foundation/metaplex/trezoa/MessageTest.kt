@@ -1,17 +1,17 @@
-package foundation.metaplex.trezoa
+package foundation.trezoaplex.trezoa
 
 import com.metaplex.signer.Signer
 import com.trezoa.publickey.PublicKey
 import com.trezoa.publickey.TrezoaPublicKey
-import foundation.metaplex.base58.decodeBase58
-import foundation.metaplex.rpc.RPC
-import foundation.metaplex.trezoaeddsa.TrezoaEddsa
-import foundation.metaplex.trezoa.MemoProgram.writeUtf8
-import foundation.metaplex.trezoa.transactions.AccountMeta
-import foundation.metaplex.trezoa.transactions.TrezoaTransactionBuilder
-import foundation.metaplex.trezoa.transactions.Transaction
-import foundation.metaplex.trezoa.transactions.TransactionInstruction
-import foundation.metaplex.trezoaeddsa.Keypair
+import foundation.trezoaplex.base58.decodeBase58
+import foundation.trezoaplex.rpc.RPC
+import foundation.trezoaplex.trezoaeddsa.TrezoaEddsa
+import foundation.trezoaplex.trezoa.MemoProgram.writeUtf8
+import foundation.trezoaplex.trezoa.transactions.AccountMeta
+import foundation.trezoaplex.trezoa.transactions.TrezoaTransactionBuilder
+import foundation.trezoaplex.trezoa.transactions.Transaction
+import foundation.trezoaplex.trezoa.transactions.TransactionInstruction
+import foundation.trezoaplex.trezoaeddsa.Keypair
 import kotlinx.coroutines.test.runTest
 import kotlin.io.encoding.Base64
 import kotlin.io.encoding.ExperimentalEncodingApi

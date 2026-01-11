@@ -6,8 +6,8 @@
 //
 @file:UseSerializers(PublicKeyAs32ByteSerializer::class)
 
-package foundation.metaplex.mplbubblegum.generated.splaccountcompression
+package foundation.trezoaplex.mplbubblegum.generated.splaccountcompression
 
-import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
+import foundation.trezoaplex.rpc.serializers.PublicKeyAs32ByteSerializer
 import kotlinx.serialization.UseSerializers
 

@@ -1,9 +1,9 @@
 @file:UseSerializers(PublicKeyAs32ByteSerializer::class)
 
-package foundation.metaplex.mplbubblegum.generated.bubblegum
+package foundation.trezoaplex.mplbubblegum.generated.bubblegum
 
-import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.PublicKeyAs32ByteSerializer
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlin.Boolean
 import kotlin.UInt
 import kotlin.ULong

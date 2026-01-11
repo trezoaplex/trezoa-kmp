@@ -1,11 +1,11 @@
-package foundation.metaplex.rpc
+package foundation.trezoaplex.rpc
 
 import com.trezoa.networking.HttpNetworkDriver
 import com.trezoa.networking.Rpc20Driver
 import com.trezoa.rpccore.JsonRpc20Request
 import com.trezoa.rpccore.get
-import foundation.metaplex.rpc.networking.NetworkDriver
-import foundation.metaplex.rpc.serializers.TrezoaResponseSerializer
+import foundation.trezoaplex.rpc.networking.NetworkDriver
+import foundation.trezoaplex.rpc.serializers.TrezoaResponseSerializer
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.builtins.ListSerializer

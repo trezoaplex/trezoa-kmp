@@ -1,12 +1,12 @@
-package foundation.metaplex.mplbubblegum.generated.bubblegum
+package foundation.trezoaplex.mplbubblegum.generated.bubblegum
 
 import com.funkatronics.kborsh.Borsh
 import com.trezoa.publickey.PublicKey
 import com.trezoa.publickey.TrezoaPublicKey
-import foundation.metaplex.rpc.serializers.AnchorInstructionSerializer
-import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.trezoa.transactions.AccountMeta
-import foundation.metaplex.trezoa.transactions.TransactionInstruction
+import foundation.trezoaplex.rpc.serializers.AnchorInstructionSerializer
+import foundation.trezoaplex.rpc.serializers.PublicKeyAs32ByteSerializer
+import foundation.trezoaplex.trezoa.transactions.AccountMeta
+import foundation.trezoaplex.trezoa.transactions.TransactionInstruction
 import kotlin.Boolean
 import kotlin.UByte
 import kotlin.UInt

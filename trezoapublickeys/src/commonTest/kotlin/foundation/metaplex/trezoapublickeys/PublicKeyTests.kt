@@ -1,8 +1,8 @@
-package foundation.metaplex.trezoapublickeys
+package foundation.trezoaplex.trezoapublickeys
 
 import com.ditchoom.buffer.PlatformBuffer
 import com.ditchoom.buffer.allocate
-import foundation.metaplex.base58.encodeToBase58String
+import foundation.trezoaplex.base58.encodeToBase58String
 import kotlinx.coroutines.runBlocking
 import kotlin.test.Test
 import kotlin.test.assertEquals

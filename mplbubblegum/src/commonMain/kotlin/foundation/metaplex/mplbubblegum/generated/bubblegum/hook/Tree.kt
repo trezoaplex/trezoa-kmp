@@ -1,13 +1,13 @@
 @file:UseSerializers(PublicKeyAs32ByteSerializer::class)
 
-package foundation.metaplex.mplbubblegum.generated.bubblegum.hook
+package foundation.trezoaplex.mplbubblegum.generated.bubblegum.hook
 
 import com.ditchoom.buffer.PlatformBuffer
 import com.ditchoom.buffer.allocate
 import com.funkatronics.kborsh.BorshDecoder
 import com.funkatronics.kborsh.BorshEncoder
-import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.PublicKeyAs32ByteSerializer
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.UseSerializers

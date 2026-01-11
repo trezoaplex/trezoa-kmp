@@ -1,9 +1,9 @@
-package foundation.metaplex.trezoaeddsa
+package foundation.trezoaplex.trezoaeddsa
 
 import com.trezoa.publickey.PublicKey
 import com.trezoa.publickey.TrezoaPublicKey
 import diglol.crypto.Ed25519
-import foundation.metaplex.trezoapublickeys.Pda
+import foundation.trezoaplex.trezoapublickeys.Pda
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName
 
@@ -58,7 +58,7 @@ object TrezoaEddsa {
     suspend fun findPda(
         programId: TrezoaPublicKey,
         seeds: Array<ByteArray>
-    ): Pda = foundation.metaplex.trezoapublickeys.PublicKey.findProgramAddress(seeds.toList(), programId)
+    ): Pda = foundation.trezoaplex.trezoapublickeys.PublicKey.findProgramAddress(seeds.toList(), programId)
 
 
     /**

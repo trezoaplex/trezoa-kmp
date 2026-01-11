@@ -1,4 +1,4 @@
-package foundation.metaplex.trezoapublickeys
+package foundation.trezoaplex.trezoapublickeys
 
 import kotlin.jvm.JvmOverloads
 

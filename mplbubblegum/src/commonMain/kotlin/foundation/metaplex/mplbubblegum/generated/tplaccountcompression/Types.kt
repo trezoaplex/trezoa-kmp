@@ -6,10 +6,10 @@
 //
 @file:UseSerializers(PublicKeyAs32ByteSerializer::class)
 
-package foundation.metaplex.mplbubblegum.generated.splaccountcompression
+package foundation.trezoaplex.mplbubblegum.generated.splaccountcompression
 
-import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.PublicKeyAs32ByteSerializer
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlin.ByteArray
 import kotlin.UByte
 import kotlin.UInt

@@ -1,10 +1,10 @@
-package foundation.metaplex.readapi
+package foundation.trezoaplex.readapi
 
 import com.trezoa.networking.HttpNetworkDriver
 import com.trezoa.networking.Rpc20Driver
 import com.trezoa.rpccore.JsonRpc20Request
 import com.trezoa.rpccore.get
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlinx.serialization.json.Json
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName

@@ -1,9 +1,9 @@
-package foundation.metaplex.rpc.serializers
+package foundation.trezoaplex.rpc.serializers
 
 import com.funkatronics.kborsh.BorshDecoder
 import com.funkatronics.kborsh.BorshEncoder
-import foundation.metaplex.amount.SolAmount
-import foundation.metaplex.amount.lamports
+import foundation.trezoaplex.amount.SolAmount
+import foundation.trezoaplex.amount.lamports
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.builtins.ByteArraySerializer
 import kotlinx.serialization.builtins.serializer

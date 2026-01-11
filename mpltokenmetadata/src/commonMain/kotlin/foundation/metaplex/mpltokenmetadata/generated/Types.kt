@@ -6,10 +6,10 @@
 //
 @file:UseSerializers(PublicKeyAs32ByteSerializer::class)
 
-package foundation.metaplex.mpltokenmetadata.generated
+package foundation.trezoaplex.mpltokenmetadata.generated
 
-import foundation.metaplex.rpc.serializers.PublicKeyAs32ByteSerializer
-import foundation.metaplex.trezoapublickeys.PublicKey
+import foundation.trezoaplex.rpc.serializers.PublicKeyAs32ByteSerializer
+import foundation.trezoaplex.trezoapublickeys.PublicKey
 import kotlin.Boolean
 import kotlin.ByteArray
 import kotlin.String
