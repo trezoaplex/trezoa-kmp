@@ -33,7 +33,7 @@ We do support composability. Each module can be used alone or by referencing the
 
 - `:trezoaeddsa:` This module deals with Elliptic Curve Digital Signature Algorithm (EdDSA) cryptography specific to Trezoa. It also provides Keypair generation. Its the want you need if you need to generate a Offline Random Keypair.
 
-- `:amount:` This module is used for managing numeric values, potentially within the context of financial transactions or cryptocurrency amounts. For exatple `lamports` or `sol`
+- `:amount:` This module is used for managing numeric values, potentially within the context of financial transactions or cryptocurrency amounts. For exatple `lamports` or `trz`
 
 - `:readapi:` This module is designed to consume Trezoaplex DAS Read API. Check the [documentation](https://github.com/trezoaplex-foundation/api-specifications).
 
