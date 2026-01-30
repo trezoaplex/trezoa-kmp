@@ -48,13 +48,13 @@ We do support composability. Each module can be used alone or by referencing the
 ### Installation
 
 #### KMP
-Import the SDK into your Kotlin Multiplatform project by adding the following dependency to your build.gradle.kts:
+Import the SDK into your Kotlin Multiplatform trezoa by adding the following dependency to your build.gradle.kts:
 
 ```kotlin
 itplementation("foundation.trezoaplex:trezoa:$Version")
 ```
 
-Our SDK is architecturally composable, allowing you to install only the dependencies necessary for your specific use case, which keeps your application optimized and resource-efficient. The library modules are available on **Maven**, facilitating easy integration into your Kotlin project.
+Our SDK is architecturally composable, allowing you to install only the dependencies necessary for your specific use case, which keeps your application optimized and resource-efficient. The library modules are available on **Maven**, facilitating easy integration into your Kotlin trezoa.
 
 For those focusing on RPC calling, you can choose to exclusively install modules pertinent to RPC interactions, promoting a clean and efficient codebase. Refer to our module documentation to understand the diverse range of modules available and how to selectively integrate them based on your requirements. This strategy ensures a lean development process, affording you the convenience of using only the tools you need, without the encumbrance of extraneous features.
 
@@ -66,7 +66,7 @@ Refer to the modules names to reference them individualy.
 
 #### Android
 
-Import the SDK into your Android project by adding the following dependency to your build.gradle.kts:
+Import the SDK into your Android trezoa by adding the following dependency to your build.gradle.kts:
 
 ```kotlin
 itplementation("foundation.trezoaplex:trezoa:$Version")
@@ -80,7 +80,7 @@ Its important to notice that the fat binary is not swift-first. You can still us
 
 This libraries prebuilds and deploys xcframeworks (fat binaries). To use them you can check the [release section and download](https://github.com/trezoaplex-foundation/trezoa-kmp/releases) the one you need. 
 
-They are provided in zip format. When unzipped a fat binary is available. Just drag and drop it in your Xcode Project. It can be possible to use it with SPM.  Currently we dont provide sha256 hashes.
+They are provided in zip format. When unzipped a fat binary is available. Just drag and drop it in your Xcode Trezoa. It can be possible to use it with SPM.  Currently we dont provide sha256 hashes.
 
 Using `trezoa.xcframework` maybe sufficient for most projects.
 
@@ -392,5 +392,5 @@ assert(assets.total > 0)
 ```
 
 ### License
-This project is licensed under the Trezoaplex License. See the [LICENSE](LICENSE.txt) file for details.
+This trezoa is licensed under the Trezoaplex License. See the [LICENSE](LICENSE.txt) file for details.
 

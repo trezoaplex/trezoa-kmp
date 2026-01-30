@@ -205,7 +205,7 @@ val SPLAccountCompressionIdl ="""
             "",
             "Learn more about TPL",
             "ConcurrentMerkleTree",
-            "[here](https://github.com/trezoa-labs/trezoa-program-library/tree/master/libraries/concurrent-merkle-tree)"
+            "[here](https://github.com/trezoa-team/trezoa-program-library/tree/master/libraries/concurrent-merkle-tree)"
           ],
           "accounts": [
             {
