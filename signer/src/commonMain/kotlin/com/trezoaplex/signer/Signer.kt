@@ -1,4 +1,4 @@
-package com.metaplex.signer
+package com.trezoaplex.signer
 
 import com.trezoa.publickey.PublicKey
 import kotlin.experimental.ExperimentalObjCName

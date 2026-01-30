@@ -1,6 +1,6 @@
 package foundation.trezoaplex.trezoa
 
-import com.metaplex.signer.Signer
+import com.trezoaplex.signer.Signer
 import com.trezoa.publickey.PublicKey
 import com.trezoa.publickey.TrezoaPublicKey
 import foundation.trezoaplex.base58.decodeBase58

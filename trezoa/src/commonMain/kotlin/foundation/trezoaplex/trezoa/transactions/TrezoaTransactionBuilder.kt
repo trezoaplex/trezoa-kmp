@@ -1,6 +1,6 @@
 package foundation.trezoaplex.trezoa.transactions
 
-import com.metaplex.signer.Signer
+import com.trezoaplex.signer.Signer
 import kotlin.experimental.ExperimentalObjCName
 import kotlin.native.ObjCName
 

@@ -90,7 +90,7 @@ class RpcIntegTests {
     @Test
     fun testRequestAirdrop() = runTest {
         val rpc = RPC("https://api.devnet.trezoa.com")
-        val signature = rpc.requestAirdrop(RpcRequestAirdropConfiguration(PublicKey("QqCCvshxtqMAL2CVALqiJB7uEeE5mjSPsseQdDzsRUo"), sol(0.1)))
+        val signature = rpc.requestAirdrop(RpcRequestAirdropConfiguration(PublicKey("QqCCvshxtqMAL2CVALqiJB7uEeE5mjSPsseQdDzsRUo"), trz(0.1)))
         assertNotNull(signature)
     } */
 }
